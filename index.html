@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البركة بروستد تشكن</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background: #fff; color: #333; scroll-behavior: smooth; }
+        header { background: #c00; color: white; padding: 20px; text-align: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        .logo { font-size: 36px; font-weight: bold; }
+        .logo span { color: #ff0; }
+        nav ul { list-style: none; padding: 0; margin: 10px 0 0; }
+        nav ul li { display: inline; margin: 0 15px; }
+        nav ul li a { color: white; text-decoration: none; font-size: 18px; }
+        nav ul li a:hover { color: #ff0; }
+        
+        .hero { background: linear-gradient(rgba(204,0,0,0.8), rgba(204,0,0,0.8)), url('https://ik.imagekit.io/iwcam3r8ka/prod/blog-header/202501/73cfcca3-425c-4294-99d5-62e0111851a2.jpg'); 
+                 background-size: cover; background-position: center; color: white; text-align: center; padding: 150px 20px; }
+        .hero h1 { font-size: 60px; margin: 0; }
+        .hero .offer { font-size: 100px; color: #ff0; margin: 20px 0; }
+        .hero p { font-size: 30px; }
+        
+        section { padding: 60px 20px; text-align: center; }
+        #menu { background: #f9f9f9; }
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+        .meal-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; }
+        .meal-card:hover { transform: translateY(-10px); box-shadow: 0 20px 30px rgba(0,0,0,0.3); }
+        .meal-card img { width: 100%; height: 250px; object-fit: cover; }
+        .meal-card h3 { background: #c00; color: white; padding: 15px; margin: 0; }
+        .meal-card p { padding: 20px; }
+        .price { font-size: 28px; color: #ff0; font-weight: bold; }
+        
+        #about { background: #c00; color: white; }
+        #contact { background: #333; color: white; }
+
+        /* Back to Top Button */
+        #backToTop {
+            position: fixed;
+            bottom: 40px;
+            left: 20px;
+            background: #c00;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: pointer;
+            display: none;
+            z-index: 1000;
+        }
+        #backToTop:hover {
+            background: #ff0;
+            color: #c00;
+        }
+
+        footer { background: #000; color: #aaa; padding: 30px; text-align: center; font-size: 14px; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 40px; }
+            .hero .offer { font-size: 70px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">البركة <span>Broasted Chicken</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#menu">المنيو</a></li>
+                <li><a href="#offers">العروض</a></li>
+                <li><a href="#about">عننا</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>عرض الافتتاح</h1>
+        <div class="offer">100</div>
+        <p>وجبة العائلة الكاملة + 5 قطع جنبية</p>
+        <p style="font-size: 24px; margin-top: 30px;">بروستد مقرمش طازج يومياً!</p>
+    </section>
+
+    <section id="offers">
+        <h2>عروضنا الخاصة</h2>
+        <img src="https://d1w7312wesee68.cloudfront.net/acWY_jX5jg73JARNXhRYuqMO_SU90VjFct2J1fKGr9U/resize:fit:720:720/plain/s3://toasttab/restaurants/restaurant-179295000000000000/menu/items/5/item-900000003427231565_1737060965.jpg" alt="وجبة بروستد" style="max-width:100%; border-radius:15px; box-shadow:0 10px 20px rgba(0,0,0,0.3);">
+        <p style="font-size:28px; color:#c00; margin-top:30px;">وجبة عائلية كاملة بـ 100 جنيه فقط!</p>
+    </section>
+
+    <section id="menu">
+        <h2>منيو البركة</h2>
+        <div class="menu-grid">
+            <div class="meal-card">
+                <img src="https://s.yimg.com/ny/api/res/1.2/Fw5AQAaujPguiMl0rklqHg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU0MDtjZj13ZWJw/https://media.zenfs.com/en/woman_s_world_418/3002b68ac49ff5d584d979843575e417" alt="بروستد تشكن">
+                <h3>وجبة بروستد عائلية</h3>
+                <p>8 قطع دجاج + بطاطس + خبز + صوصات</p>
+                <div class="price">150 جنيه</div>
+            </div>
+            <div class="meal-card">
+                <img src="https://ik.imagekit.io/iwcam3r8ka/prod/blog-header/202501/73cfcca3-425c-4294-99d5-62e0111851a2.jpg" alt="ستربس">
+                <h3>ستربس حار</h3>
+                <p>6 قطع ستربس + بطاطس + مشروب</p>
+                <div class="price">80 جنيه</div>
+            </div>
+            <div class="meal-card">
+                <img src="https://www.supermarketperimeter.com/ext/resources/2023/09/26/broaster-2.webp?height=667&t=1695741760&width=1080" alt="ساندويتش">
+                <h3>ساندويتش بروستد</h3>
+                <p>دجاج مقرمش + خس + صوص خاص</p>
+                <div class="price">45 جنيه</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>عن البركة بروستد تشكن</h2>
+        <p>نقدم أفضل دجاج بروستد مقرمش وطازج يومياً بأجود المكونات. طعم لا يُقاوم يجعلك ترجع مرة أخرى!</p>
+    </section>
+
+    <section id="contact">
+        <h2>اتصل بنا</h2>
+        <p>هاتف: 0123456789</p>
+        <p>فروع: الإسكندرية - القاهرة - الجيزة</p>
+        <p>طلبات دليفري عبر التطبيقات</p>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop">⬆️ أعلى الصفحة</button>
+
+    <footer>
+        &copy; 2025 البركة بروستد تشكن - جميع الحقوق محفوظة
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Smooth Scroll
+        document.querySelectorAll('nav ul li a').forEach(link => {
+            link.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(link.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // Back to Top
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.style.display = 'block';
+            } else {
+                backToTopBtn.style.display = 'none';
+            }
+        });
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
